@@ -49,7 +49,7 @@ const Projects = () => (
           </Center>
         </Section>
         <Section>
-          <WorkGridItem id="chip-8" title="CHIP-8 System Emulator" thumbnail={thumbChip}>
+          <WorkGridItem id="chip8" title="CHIP-8 System Emulator" thumbnail={thumbChip}>
           C++ CHIP-8 virtual machine interpreter with SDL2
           </WorkGridItem>
           <Center >

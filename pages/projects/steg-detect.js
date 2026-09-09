@@ -4,7 +4,8 @@ import {
     List,
     ListItem,
     Button,
-    Stack
+    Stack,
+    Heading
   } from '@chakra-ui/react'
   import Layout from '../../components/layouts/article'
   import { Title, Meta } from '../../components/work'
