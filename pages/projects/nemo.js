@@ -16,18 +16,18 @@ import {
       <Container maxW="container.xl">
         <Stack direction={['column', 'row']} my={4} spacing='24px' justify="space-between">
           <Title>
-              NEMO Update <Badge>Feb 2023 - Jul 2023</Badge>
+              NEMO Update <Badge>February 2023 - April 2023</Badge>
           </Title>
           <Button leftIcon={<BsGithub/>} colorScheme="teal" size='sm' variant='solid' isDisabled={true}>
             Private Repo
           </Button>
         </Stack>
         <P>
-        Helped update the NEMO Interstellar Dynamics Toolbox to support the creation of line/scatter plots from an Astropy table
+        Helped update the NEMO Interstellar Dynamics Toolbox with Dr. Peter Teuben to support the creation of line/scatter plots from an Astropy table
         </P>
         <List ml={4} my={4}>
           <ListItem>
-            <Meta>Technologies Used: </Meta>
+            <Meta>Technologies Used</Meta>
             <span>Python (Docopt, Matplotlib, Astropy) </span>
           </ListItem>
         </List>  

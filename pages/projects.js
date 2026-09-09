@@ -10,6 +10,7 @@ import thumbMarket from '../public/images/projects/mmd.png'
 import thumbSteg from '../public/images/projects/steg-detect-01.png'
 import thumbNemo from '../public/images/projects/nemo.png'
 import thumbMol from '../public/images/projects/trimethylhexane.png'
+import thumbChip from '../public/images/projects/chip01.png'
 
 const Projects = () => (
   <Layout title="Projects">
@@ -31,7 +32,7 @@ const Projects = () => (
       <SimpleGrid columns={[1, 1, 2]} gap={6}>
         <Section>
           <WorkGridItem id="chess-ai" title="Chess AI" thumbnail={thumbChess}>
-          Simple Chess AI using minimax algorithm with alpha-beta pruning
+          Chess AI using minimax with alpha-beta pruning
           </WorkGridItem>
           <Center >
             <Tag>Web-Dev</Tag>
@@ -40,11 +41,20 @@ const Projects = () => (
         </Section>
         <Section>
           <WorkGridItem id="market-mood" title="Market Mood Detector" thumbnail={thumbMarket}>
-          Market mood detection based on sentiment analysis
+          Financial sentiment dashboard using FinBERT to analyse stock news
           </WorkGridItem>
           <Center >
-            <Tag>ML (Sentiment Analysis)</Tag>
-            <Tag>Fullstack</Tag>
+            <Tag>Machine Learning</Tag>
+            <Tag>Full-Stack</Tag>
+          </Center>
+        </Section>
+        <Section>
+          <WorkGridItem id="chip-8" title="CHIP-8 System Emulator" thumbnail={thumbChip}>
+          C++ CHIP-8 virtual machine interpreter with SDL2
+          </WorkGridItem>
+          <Center >
+            <Tag>Systems</Tag>
+            <Tag>C++</Tag>
           </Center>
         </Section>
       </SimpleGrid>
@@ -60,20 +70,19 @@ const Projects = () => (
       <SimpleGrid columns={[1, 1, 2]} gap={6}>
         <Section delay={0.2}>
           <WorkGridItem id="steg-detect" thumbnail={thumbSteg} title="StegDetect">
-          Using machine learning to detect steganography within images
+          Machine learning system for detecting steganography in images
           </WorkGridItem>
           <Center >
-            <Tag>ML</Tag>
-            <Tag>Fullstack</Tag>
-            <Tag>API</Tag>
+            <Tag>Machine Learning</Tag>
+            <Tag>Full-Stack</Tag>
           </Center>
         </Section>
         <Section>
           <WorkGridItem id="fsm" thumbnail={thumbFSM} title="Search and Tracking">
-          Fast Sweeping Method with Cost Function
+          Terrain-aware pathfinding using the Fast Sweeping Method
           </WorkGridItem>
           <Center >
-            <Tag>Python</Tag>
+            <Tag>Research</Tag>
             <Tag>Algorithms</Tag>
           </Center>
         </Section>
@@ -91,7 +100,7 @@ const Projects = () => (
           </WorkGridItem>
           <Center >
             <Tag>C++</Tag>
-            <Tag>Python</Tag>
+            <Tag>Research</Tag>
           </Center>
         </Section>
       </SimpleGrid>

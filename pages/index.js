@@ -135,7 +135,7 @@ const Home = () => (
             title="Market Mood Detector"
             thumbnail={thumbMarket}
           >
-            Sentiment Analysis for Predictions
+            Financial Sentiment Dashboard Using ML to Analyse Stock News
           </GridItem>
         </SimpleGrid>
 
