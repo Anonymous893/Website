@@ -113,7 +113,7 @@ const Home = () => (
          Bio
         </Heading>
         <Paragraph>
-        Hi, I&apos;m Jessica.
+        Hi, I&apos;m Jessica. I'm currently a grad student studying CS at Georgia Tech.
         </Paragraph>
       </Section>
 
