@@ -28,7 +28,7 @@ const Typewriter = ({ text, delay = 100 }) => {
         display="inline-block"
         w="2px"
         h="1em"
-        bg={useColorModeValue('teal.500', 'teal.200')}
+        bg={useColorModeValue('#6b4c3b', 'teal.200')}
         ml={1}
         verticalAlign="middle"
         sx={{

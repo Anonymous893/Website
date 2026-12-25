@@ -28,7 +28,12 @@ export const Meta = ({ children }) => (
 )
 
 export const Tag = ({ children }) => (
-  <Badge colorScheme="teal" mr={2}>
+  <Badge
+    variant="subtle"
+    colorScheme="teal"
+    mr={2}
+    _light={{ bg: '#e3d5c3', color: '#4a3326' }}
+  >
     {children}
   </Badge>
 )

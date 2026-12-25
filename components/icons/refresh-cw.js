@@ -8,7 +8,7 @@ const RefreshCWIcon = props => (
     strokeWidth={2}
     strokeLinecap="round"
     strokeLinejoin="round"
-    className="feather feather-refresh-cw"
+    className="fragment fragment-refresh-cw"
     {...props}
   >
     <path d="M23 4L23 10 17 10" />
