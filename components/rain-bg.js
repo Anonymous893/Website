@@ -4,8 +4,8 @@ import { useColorModeValue } from '@chakra-ui/react'
 const RainBg = () => {
   const canvasRef = useRef(null)
   const dropColor = useColorModeValue(
-    'rgba(107, 76, 59, 0.2)',   // subtle warm brown in light mode
-    'rgba(129, 230, 217, 0.16)' // subtle teal in dark mode
+    'rgba(107, 76, 59, 0.32)',
+    'rgba(129, 230, 217, 0.28)'
   )
 
   useEffect(() => {
@@ -18,14 +18,26 @@ const RainBg = () => {
     if (!canvas) return
     const ctx = canvas.getContext('2d')
 
-    let width = (canvas.width = window.innerWidth)
-    let height = (canvas.height = window.innerHeight)
+    let dpr = Math.min(window.devicePixelRatio || 1, 2)
+    let width = window.innerWidth
+    let height = window.innerHeight
 
-    const dropCount = width < 600 ? 40 : 85
+    const setSize = () => {
+      dpr = Math.min(window.devicePixelRatio || 1, 2)
+      width = window.innerWidth
+      height = window.innerHeight
+      canvas.width = width * dpr
+      canvas.height = height * dpr
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0)
+    }
+
+    setSize()
+
+    const dropCount = width < 600 ? 45 : 90
     const drops = Array.from({ length: dropCount }, () => ({
       x: Math.random() * width,
       y: Math.random() * height,
-      len: 10 + Math.random() * 14,
+      len: 12 + Math.random() * 14,
       speed: 4 + Math.random() * 4
     }))
 
@@ -33,7 +45,7 @@ const RainBg = () => {
     const draw = () => {
       ctx.clearRect(0, 0, width, height)
       ctx.strokeStyle = dropColor
-      ctx.lineWidth = 1
+      ctx.lineWidth = 1.25
       ctx.lineCap = 'round'
 
       ctx.beginPath()
@@ -53,17 +65,12 @@ const RainBg = () => {
       reqId = requestAnimationFrame(draw)
     }
 
-    const handleResize = () => {
-      width = canvas.width = window.innerWidth
-      height = canvas.height = window.innerHeight
-    }
-
-    window.addEventListener('resize', handleResize)
+    window.addEventListener('resize', setSize)
     draw()
 
     return () => {
       cancelAnimationFrame(reqId)
-      window.removeEventListener('resize', handleResize)
+      window.removeEventListener('resize', setSize)
     }
   }, [dropColor])
 
@@ -76,7 +83,7 @@ const RainBg = () => {
         width: '100vw',
         height: '100vh',
         pointerEvents: 'none',
-        zIndex: 0
+        zIndex: 1
       }}
     />
   )

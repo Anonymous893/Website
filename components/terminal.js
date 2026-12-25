@@ -60,15 +60,9 @@ const Terminal = () => {
 
     let response
     if (cmd === 'help') {
-      response =
-        'Commands: ls, languages, tech, interests, clear (also supports cat <section>)'
+      response = 'Commands: ls, languages, tech, interests, clear'
     } else if (cmd === 'ls') {
       response = Object.keys(SKILLS).join('   ')
-    } else if (cmd.startsWith('cat ')) {
-      const topic = cmd.replace(/^cat\s+/, '')
-      response = SKILLS[topic]
-        ? SKILLS[topic].join(' • ')
-        : `cat: ${topic}: No such file or section`
     } else if (SKILLS[cmd]) {
       response = SKILLS[cmd].join(' • ')
     } else {
@@ -169,7 +163,7 @@ const Terminal = () => {
             ref={inputRef}
             aria-label="Terminal command input"
             variant="unstyled"
-            placeholder="Try 'help', 'ls', or 'cat languages'..."
+            placeholder="Try 'help', 'ls', or 'languages'..."
             value={input}
             onChange={(e) => setInput(e.target.value)}
             onKeyDown={handleKeyDown}

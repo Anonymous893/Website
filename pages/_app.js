@@ -1,5 +1,6 @@
 import Layout from '../components/layouts/main'
 import Fonts from '../components/fonts'
+import RainBg from '../components/rain-bg'
 import { AnimatePresence } from 'framer-motion'
 import Chakra from '../components/chakra'
 import { useEffect } from 'react'
