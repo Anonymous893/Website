@@ -1,4 +1,3 @@
-JavaScript
 import {
   Container,
   Badge,
