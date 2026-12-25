@@ -3,12 +3,10 @@ import {
     Badge,
     List,
     ListItem,
-    Button,
     Stack
   } from '@chakra-ui/react'
   import Layout from '../../components/layouts/article'
-  import { Title, Meta, WorkImage } from '../../components/work'
-  import { BsGithub } from 'react-icons/bs'
+  import { Title, Meta, WorkImage, PrivateRepoButton } from '../../components/work'
   import P from '../../components/paragraph'
   
   const Work = () => (
@@ -18,9 +16,7 @@ import {
           <Title>
               Search and Tracking <Badge>February 2023 - June 2023</Badge>
           </Title>
-          <Button leftIcon={<BsGithub/>} colorScheme="teal" size='sm' variant='solid' isDisabled={true}>
-            Private Repo
-          </Button>
+          <PrivateRepoButton />
         </Stack>
         <P>
         Research project investigating search and tracking algorithms for movement through dynamic environments, under the guidance of Dr. Triet Le. 

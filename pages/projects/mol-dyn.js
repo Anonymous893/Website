@@ -3,13 +3,11 @@ import {
     Badge,
     List,
     ListItem,
-    Button,
     Stack,
     Heading
   } from '@chakra-ui/react'
   import Layout from '../../components/layouts/article'
-  import { Title, WorkImage, Meta } from '../../components/work'
-  import { BsGithub } from 'react-icons/bs'
+  import { Title, WorkImage, Meta, PrivateRepoButton } from '../../components/work'
   import P from '../../components/paragraph'
   
   const Work = () => (
@@ -19,9 +17,7 @@ import {
           <Title>
               Molecular Dynamics <Badge>June 2020 - August 2020</Badge>
           </Title>
-          <Button leftIcon={<BsGithub/>} colorScheme="teal" size='sm' variant='solid' isDisabled={true}>
-            Private Repo
-          </Button>
+          <PrivateRepoButton />
         </Stack>
         <P>
           High school research internship through the USAEOP REAP program at Johns Hopkins University and HEMI. Under the guidance of Dr. Mark Robbins and Marco Galvani, 
@@ -76,7 +72,7 @@ import {
           the molecules and the macroscopic properties measured from the system.
         </P>
         <P>
-          Molecular dynamics simulations can require a lot of computationation. 
+          Molecular dynamics simulations can require a lot of computation. 
           To deal with this, jobs were submitted to the MARCC high-performance computing cluster using Linux and the SLURM workload manager.
         </P>
         <P>

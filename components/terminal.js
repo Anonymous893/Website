@@ -163,7 +163,7 @@ const Terminal = () => {
             ref={inputRef}
             aria-label="Terminal command input"
             variant="unstyled"
-            placeholder="Try 'help', 'ls', or 'languages'..."
+            placeholder="Try 'help' or 'ls'..."
             value={input}
             onChange={(e) => setInput(e.target.value)}
             onKeyDown={handleKeyDown}

@@ -32,7 +32,7 @@ const Projects = () => (
       <SimpleGrid columns={[1, 1, 2]} gap={6}>
         <Section>
           <WorkGridItem id="chess-ai" title="Chess AI" thumbnail={thumbChess}>
-          Chess AI using minimax with alpha-beta pruning
+          Custom chess engine in TypeScript with alpha-beta search
           </WorkGridItem>
           <Center >
             <Tag>Web-Dev</Tag>
@@ -87,11 +87,12 @@ const Projects = () => (
           </Center>
         </Section>
         <Section delay={0.2}>
-          <WorkGridItem id="nemo" thumbnail={thumbNemo} title="Nemo">
-            NEMO Update
+          <WorkGridItem id="nemo" thumbnail={thumbNemo} title="NEMO Update">
+            Python CLI &amp; Astropy plotting updates for NEMO tabplot
           </WorkGridItem>
           <Center >
             <Tag>Python</Tag>
+            <Tag>CLI</Tag>
           </Center>
         </Section>
         <Section delay={0.2}>

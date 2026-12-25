@@ -1,17 +1,14 @@
 import {
     Container,
     Badge,
-    Link,
     List,
     ListItem,
-    Button,
     Stack,
     Heading,
     Divider
   } from '@chakra-ui/react'
   import Layout from '../../components/layouts/article'
-  import { Title, WorkImage, Meta } from '../../components/work'
-  import { BsGithub } from 'react-icons/bs'
+  import { Title, WorkImage, Meta, ProjectButton } from '../../components/work'
   import P from '../../components/paragraph'
   
   const Work = () => (
@@ -21,11 +18,9 @@ import {
           <Title>
               Market Mood Detector <Badge>December 2022 - September 2026</Badge>
           </Title>
-          <Link href="https://github.com/Anonymous893/Market-Mood-Detector" target="_blank">
-            <Button leftIcon={<BsGithub/>} colorScheme="teal" size='sm' variant='solid'>
-              View Source
-            </Button>
-          </Link>
+          <ProjectButton href="https://github.com/Anonymous893/Market-Mood-Detector">
+            View Source
+          </ProjectButton>
         </Stack>
         <P>
           A financial sentiment dashboard that analyses current stock news with FinBERT, generates confidence-backed market-mood signals, 
@@ -36,7 +31,7 @@ import {
           Users enter a stock ticker, the backend retrieves current news, removes duplicate stories, evaluates each article with FinBERT, 
           and aggregates the results into an overall market-mood signal.
         </P>
-        <Heading as="h3" size="md" mt={8} mb={4}> Technologies </Heading>
+        <Heading as="h3" size="md" mt={8} mb={2}> Technologies </Heading>
         <List ml={4} my={4}>
           <ListItem>
             <Meta>Frontend</Meta>
@@ -55,8 +50,8 @@ import {
             <span>Yahoo Finance RSS</span>
           </ListItem>
         </List>
-        <Divider my={8} />
-        <Heading as="h3" size="md" mt={8} mb={4}> Analysis Pipeline </Heading>
+        <Divider my={6} />
+        <Heading as="h3" size="md" mt={8} mb={2}> Analysis Pipeline </Heading>
         <P> 
           The analysis begins by collecting recent financial news associated with the selected ticker. 
           Before sentiment analysis, the backend performs two levels of deduplication: MD5 hashing removes exact duplicates, 
@@ -70,7 +65,7 @@ import {
           These article-level signals are then aggregated into an overall market-mood score. Stronger and more recent signals receive greater influence, 
           while weak neutral stories have less impact on the final result.
         </P>
-        <Heading as="h3" size="md" mt={8} mb={4}> Market-Mood Signal </Heading>
+        <Heading as="h3" size="md" mt={8} mb={2}> Market-Mood Signal </Heading>
         <P>
           The aggregated sentiment is translated into a market mood: Strong Buy, Buy, Hold, Sell, or Strong Sell. 
           When the available evidence is too limited, the system returns Insufficient Data instead of producing an unreliable signal.
@@ -79,16 +74,13 @@ import {
           The verdict describes the direction and strength of sentiment expressed in the collected news, 
           rather than attempting to predict a stock's future price.
         </P>
-        <Heading as="h3" size="md" mt={8} mb={4}> Confidence Scoring </Heading>
+        <Heading as="h3" size="md" mt={8} mb={2}> Confidence Scoring </Heading>
         <P>
           In addition to the sentiment signal, the system calculates a confidence score from 0% to 100%. 
           Rather than treating sentiment strength alone as evidence of reliability, the score combines multiple characteristics of the available news:
           signal magnitude, consensus strength, article volume, source quality, recency, source stability.
         </P>
-        <Heading as="h3" size="md" mt={8} mb={4}> Screenshots </Heading>
-        <P>
-          Some screenshots from the project:
-        </P>
+        <Heading as="h3" size="md" mt={8} mb={2}> Screenshot </Heading>
         <WorkImage src="/images/projects/market-mood-02.png" alt="Screenshots" /> 
       </Container>
     </Layout>
