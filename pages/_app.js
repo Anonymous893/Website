@@ -27,6 +27,7 @@ function Website({ Component, pageProps }) {
     <>
       <Chakra cookies={pageProps.cookies}>
         <Fonts />
+        <RainBg />
         <Layout router={router}>
           <AnimatePresence
             exitBeforeEnter
