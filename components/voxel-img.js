@@ -9,8 +9,8 @@ function easeOutCirc(x) {
 }
 
 // Tune these to match how big /tree.glb looks in your frustum
-const MIN_ZOOM = 0.65
-const MAX_ZOOM = 2.2
+const MIN_ZOOM = 0.55
+const MAX_ZOOM = 1.2
 
 const VoxelPic = () => {
   const refContainer = useRef()

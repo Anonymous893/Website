@@ -36,11 +36,11 @@ const ProfileImage = chakra(Image, {
 
 const Home = () => {
   const cardBg = useColorModeValue('whiteAlpha.500', 'whiteAlpha.200')
-  const primaryBtnBg = useColorModeValue('#6b4c3b', 'grassTeal')
+  const primaryBtnBg = useColorModeValue('#6b4c3b', 'teal.200')
   const primaryBtnColor = useColorModeValue('white', '#202023')
-  const primaryBtnHoverBg = useColorModeValue('#563c2e', 'teal.200')
-  const socialBorder = useColorModeValue('#6b4c3b', 'whiteAlpha.400')
-  const socialColor = useColorModeValue('#6b4c3b', 'grassTeal')
+  const primaryBtnHoverBg = useColorModeValue('#563c2e', 'teal.300')
+  const socialBorder = useColorModeValue('#6b4c3b', 'teal.200')
+  const socialColor = useColorModeValue('#6b4c3b', 'teal.200')
   const socialHoverBg = useColorModeValue(
     'rgba(107, 76, 59, 0.08)',
     'whiteAlpha.100'

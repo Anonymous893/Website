@@ -19,13 +19,16 @@ import ThemeToggleButton from './theme-toggle-button'
 
 const LinkItem = ({ href, path, target, children, ...props }) => {
   const active = path === href
-  const inactiveColor = useColorModeValue('gray200', 'whiteAlpha.900')
+  const inactiveColor = useColorModeValue('gray.800', 'whiteAlpha.900')
+  const activeBg = useColorModeValue('#6b4c3b', 'teal.200')
+  const activeColor = useColorModeValue('white', '#202023')
   return (
     <NextLink href={href} passHref scroll={false}>
       <Link
         p={2}
-        bg={active ? 'grassTeal' : undefined}
-        color={active ? '#202023' : inactiveColor}
+        bg={active ? activeBg : undefined}
+        color={active ? activeColor : inactiveColor}
+        borderRadius="md"
         target={target}
         {...props}
       >

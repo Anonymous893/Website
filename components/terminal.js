@@ -37,7 +37,7 @@ const Terminal = () => {
   const headerBg = useColorModeValue('blackAlpha.100', 'whiteAlpha.200')
   const borderColor = useColorModeValue('gray.200', 'whiteAlpha.300')
   const mutedColor = useColorModeValue('gray.600', 'whiteAlpha.700')
-  const accentColor = useColorModeValue('#6b4c3b', 'grassTeal')
+  const accentColor = useColorModeValue('#6b4c3b', 'teal.300')
 
   useEffect(() => {
     if (scrollRef.current) {
